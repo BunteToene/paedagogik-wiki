@@ -17,7 +17,21 @@
     "instagram": {
       "state": "done",
       "at": "2026-12-28T18:30:05.004204+00:00",
-      "media_id": "18108158459643290"
+      "media_id": "18108158459643290",
+      "insights": {
+        "at": "2026-12-29T01:53:22.003484+00:00",
+        "alter_stunden": 7.4,
+        "_fehler": [
+          "reach: IG Story-Zahl reach: HTTP 400 (#10) Not enough viewers for the media to show ins",
+          "views: IG Story-Zahl views: HTTP 400 (#10) Not enough viewers for the media to show ins",
+          "total_interactions: IG Story-Zahl total_interactions: HTTP 400 (#10) Not enough viewers for the medi",
+          "profile_visits: IG Story-Zahl profile_visits: HTTP 400 (#10) Not enough viewers for the media to",
+          "follows: IG Story-Zahl follows: HTTP 400 (#10) Not enough viewers for the media to show i",
+          "replies: IG Story-Zahl replies: HTTP 400 (#10) Not enough viewers for the media to show i",
+          "shares: IG Story-Zahl shares: HTTP 400 (#10) Not enough viewers for the media to show in",
+          "navigation: IG Story-Zahl navigation: HTTP 400 (#10) Not enough viewers for the media to sho"
+        ]
+      }
     },
     "facebook": {
       "state": "done",
