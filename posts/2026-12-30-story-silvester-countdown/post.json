@@ -12,5 +12,15 @@
   ],
   "story_variante": "B",
   "reel": "2026-12-30-5-minuten-idee-silvester-countdown",
-  "approved": true
+  "approved": true,
+  "status": {
+    "instagram": {
+      "state": "posting",
+      "since": "2026-12-30T18:30:05.252369+00:00"
+    },
+    "facebook": {
+      "state": "posting",
+      "since": "2026-12-30T18:30:05.252385+00:00"
+    }
+  }
 }
