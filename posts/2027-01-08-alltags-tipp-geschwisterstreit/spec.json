@@ -1,0 +1,144 @@
+{
+ "type": "reel",
+ "publish_at": "2027-01-08T11:00:00+00:00",
+ "uhrzeit": "12:00",
+ "slot": 1,
+ "linkedin_zeit": "08:30",
+ "accent": "#D81F4C",
+ "suchwort": "Geschwisterstreit",
+ "teil2": false,
+ "hook_varianten": [
+  "Streiten deine Kinder ständig?",
+  "Geschwisterstreit: Musst du eingreifen?",
+  "Der hat angefangen! Und jetzt?",
+  "3 Tipps gegen Dauerstreit",
+  "Du musst kein Richter sein"
+ ],
+ "cover_text": "Streiten deine Kinder STÄNDIG?",
+ "kid": null,
+ "design": {
+  "series": "Alltags-Tipp",
+  "scenes": [
+   [
+    "Streiten deine Kinder ständig?",
+    "Du musst kein Richter sein."
+   ],
+   [
+    "Warten",
+    "Erst einmal kurz abwarten."
+   ],
+   [
+    "Zuhören",
+    "Beide Seiten in Ruhe anhören."
+   ],
+   [
+    "Fair",
+    "Keinen Schuldigen suchen."
+   ],
+   [
+    "Worum streiten deine Kinder?",
+    "Folg uns für mehr Kita-Wissen."
+   ]
+  ]
+ },
+ "caption": "Geschwisterstreit: 3 Tipps, damit du nicht immer Richter bist 👇\n\n„Der hat angefangen!“ „Nein, die!“ Bei Geschwistern hörst du das oft mehrmals am Tag. Warte erst kurz ab, ob sie es allein schaffen. Wenn nicht, hör beide in Ruhe an und frag nach einer Lösung statt nach dem Schuldigen. Wird gehauen oder ist ein Kind klar unterlegen, geh sofort dazwischen.\n\n💬 Worum streiten deine Kinder am meisten? Ein Wort reicht.\n📌 Speichern für den nächsten Streit ums Auto.\n➡️ Schick es an Eltern mit zwei oder mehr Kindern.\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#geschwisterstreit #geschwister #streit #elternsein #kita",
+ "first_comment": "Eine Frage, die oft weiterhilft: „Was braucht ihr, damit ihr beide weiterspielen könnt?“ 🤝👇",
+ "youtube": {
+  "title": "Geschwisterstreit: Musst du immer eingreifen? #shorts #eltern #kita",
+  "description": "Geschwisterstreit gehört in vielen Familien dazu. Du musst kein Richter sein.\n\nDrei Dinge helfen dabei: erst einmal kurz abwarten, beide Seiten in Ruhe anhören und keinen Schuldigen suchen. So lernen Kinder, selbst Lösungen zu finden.\n\nWird gehauen oder ist ein Kind klar unterlegen, geh sofort dazwischen.\n\nWorum streiten deine Kinder am meisten? Ein Wort reicht.\n\nHinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nDie Stimme in den Videos basiert auf der echten Stimme unserer Kita-Leitung und wird mit KI erzeugt. Die Texte entstehen mit KI-Unterstützung, unser pädagogisches Team prüft und gibt sie frei.\n\n#geschwisterstreit #geschwister #streit #pädagogik #erzieher #shorts",
+  "tags": [
+   "Geschwisterstreit",
+   "Geschwister streiten",
+   "Kinder streiten ständig",
+   "Streit unter Geschwistern",
+   "Alltags-Tipp",
+   "Elternsein",
+   "Pädagogik-Wiki",
+   "Kita",
+   "Kleinkind",
+   "Erziehung",
+   "Elterntipps",
+   "Pädagogik",
+   "Erzieherin",
+   "Kindheitspädagogik",
+   "Shorts"
+  ],
+  "thumbnail": "cover.jpg",
+  "comment": "Eine Frage, die oft weiterhilft: „Was braucht ihr, damit ihr beide weiterspielen könnt?“ 🤝👇"
+ },
+ "tiktok": "Geschwisterstreit 🤝 Du musst kein Richter sein. Drei Dinge helfen. Wird gehauen, geh sofort dazwischen. Worum streiten deine Kinder? #geschwisterstreit #geschwister #streit #elternsein #kita",
+ "v2": {
+  "hookstyle": "punch",
+  "hook": [
+   "Streiten deine Kinder ständig?",
+   "Du musst kein Richter sein."
+  ],
+  "bar": [
+   "Geschwisterstreit",
+   "Alltags-Tipp Nr. 6"
+  ],
+  "promise": [
+   "Kein Richter,<br>eher Vermittler.",
+   "Drei Dinge helfen:"
+  ],
+  "items": [
+   [
+    "Erst einmal kurz abwarten.",
+    "Warten"
+   ],
+   [
+    "Beide Seiten in Ruhe anhören.",
+    "Zuhören"
+   ],
+   [
+    "Keinen Schuldigen suchen.",
+    "Fair"
+   ]
+  ],
+  "why": "So lernen Kinder, selbst Lösungen zu finden.",
+  "end": [
+   "Worum streiten deine Kinder?",
+   "Folg uns für mehr Kita-Wissen."
+  ],
+  "say": [
+   "Geschwisterstreit gehört in vielen Familien dazu.",
+   "Du musst kein Richter sein.",
+   "Drei Dinge helfen dabei:",
+   "Eins. Erst einmal kurz abwarten.",
+   "Zwei. Beide Seiten in Ruhe anhören.",
+   "Drei. Keinen Schuldigen suchen.",
+   "So lernen Kinder, selbst Lösungen zu finden.",
+   "Folg uns für mehr Kitawissen."
+  ],
+  "keys": [
+   null,
+   "Richter",
+   null,
+   "abwarten",
+   "Seiten",
+   "Schuldigen",
+   "Lösungen",
+   null
+  ],
+  "story": {
+   "frage": "Haben deine Kinder heute schon gestritten?",
+   "ja": "Ja, mehrmals",
+   "nein": "Nein, ganz friedlich"
+  },
+  "melodie": [
+   "einzeln",
+   "einzeln",
+   "einzeln",
+   "verbunden",
+   "verbunden",
+   "verbunden",
+   "einzeln",
+   "einzeln"
+  ]
+ },
+ "platforms": [
+  "instagram",
+  "facebook",
+  "youtube"
+ ]
+}

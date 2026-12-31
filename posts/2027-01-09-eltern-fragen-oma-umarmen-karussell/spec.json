@@ -1,0 +1,36 @@
+{
+ "type": "carousel",
+ "publish_at": "2027-01-09T11:00:00+00:00",
+ "accent": "#00A3C4",
+ "cover_text": "Muss dein Kind alle UMARMEN?",
+ "design": {
+  "series": "Zum Nachlesen",
+  "topic": "",
+  "title": "Muss dein Kind alle UMARMEN?",
+  "badge": "",
+  "items": [
+   [
+    "Eine andere Begrüßung anbieten",
+    "Winken, abklatschen oder ein Faustgruß. Dein Kind sucht aus, was ihm gerade passt."
+   ],
+   [
+    "Vorher mit Oma und Opa reden",
+    "Ein kurzer Satz am Telefon reicht: „Unser Kind entscheidet zurzeit selbst, wen es drückt.“"
+   ],
+   [
+    "Nicht überreden",
+    "Auch „Oma ist sonst traurig“ macht Druck. Ein freundliches Hallo genügt."
+   ],
+   [
+    "Zeit zum Ankommen geben",
+    "Viele Kinder tauen nach einer Weile auf. Dann kommt die Umarmung manchmal von allein."
+   ],
+   [
+    "Ein Nein ernst nehmen",
+    "So lernt dein Kind: Mein Körper gehört mir. Das gilt auch beim Kitzeln und Toben."
+   ]
+  ],
+  "cta": "Wie begrüßt dein Kind Oma und Opa?",
+  "share": "Und schick es deiner Kollegin."
+ }
+}

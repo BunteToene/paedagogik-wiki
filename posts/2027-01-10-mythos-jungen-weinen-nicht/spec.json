@@ -1,0 +1,144 @@
+{
+ "type": "reel",
+ "publish_at": "2027-01-10T08:00:00+00:00",
+ "uhrzeit": "09:00",
+ "slot": 1,
+ "linkedin_zeit": "08:30",
+ "accent": "#00A3C4",
+ "suchwort": "Jungen weinen nicht",
+ "teil2": false,
+ "hook_varianten": [
+  "Darf dein Sohn weinen?",
+  "Jungen weinen nicht: Mythos oder Fakt?",
+  "Diesen Satz braucht kein Junge",
+  "Trösten macht nicht schwach",
+  "Weinen braucht manchmal Mut"
+ ],
+ "cover_text": "Darf dein Sohn WEINEN?",
+ "kid": null,
+ "design": {
+  "series": "Mythos oder Fakt",
+  "scenes": [
+   [
+    "Darf dein Sohn weinen?",
+    "Mythos oder Fakt?"
+   ],
+   [
+    "Fakt",
+    "Weinen ist für alle Kinder normal."
+   ],
+   [
+    "Fakt",
+    "Trösten macht ein Kind nicht schwach."
+   ],
+   [
+    "Fakt",
+    "Gefühle zeigen braucht oft Mut."
+   ],
+   [
+    "Hast du den Satz schon gehört?",
+    "Folg uns für mehr Kita-Wissen."
+   ]
+  ]
+ },
+ "caption": "Jungen weinen nicht? Mythos oder Fakt 👇\n\n„Reiß dich zusammen“, „Sei kein Mädchen“: Solche Sätze bekommen Jungen bis heute zu hören. Weinen gehört bei allen Kindern dazu, und Trösten verwöhnt nicht. Nimm deinen Sohn in den Arm und sag, was du siehst: „Das hat richtig wehgetan.“\n\n💬 Hast du den Satz schon einmal gehört? Schreib Ja oder Nein.\n📌 Speichern als Erinnerung für den nächsten Sturz.\n➡️ Schick es an Papas, Opas und Onkel.\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#jungenweinennicht #gefühle #jungs #elternsein #kita",
+ "first_comment": "Statt „Ist doch nicht schlimm“ könnt ihr sagen: „Ich sehe, das tut weh. Komm her.“ 🤍👇",
+ "youtube": {
+  "title": "Jungen weinen nicht? Der Mythos-Check #shorts #eltern #kita",
+  "description": "Jungen weinen nicht: Das denken viele immer noch. Mythos oder Fakt?\n\nHier kommt der Check: Weinen ist für alle Kinder normal. Trösten macht ein Kind nicht schwach. Gefühle zeigen braucht oft Mut. Jeder Junge darf traurig sein.\n\nHast du den Satz schon einmal gehört? Schreib Ja oder Nein.\n\nHinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nDie Stimme in den Videos basiert auf der echten Stimme unserer Kita-Leitung und wird mit KI erzeugt. Die Texte entstehen mit KI-Unterstützung, unser pädagogisches Team prüft und gibt sie frei.\n\n#jungenweinennicht #gefühle #jungs #pädagogik #erzieher #shorts",
+  "tags": [
+   "Jungen weinen nicht",
+   "Jungs dürfen weinen",
+   "Gefühle Jungen",
+   "Kind trösten",
+   "Mythos oder Fakt",
+   "Elternsein",
+   "Pädagogik-Wiki",
+   "Kita",
+   "Kleinkind",
+   "Erziehung",
+   "Elterntipps",
+   "Pädagogik",
+   "Erzieherin",
+   "Kindheitspädagogik",
+   "Shorts"
+  ],
+  "thumbnail": "cover.jpg",
+  "comment": "Statt „Ist doch nicht schlimm“ könnt ihr sagen: „Ich sehe, das tut weh. Komm her.“ 🤍👇"
+ },
+ "tiktok": "Jungen weinen nicht? 🤍 Mythos oder Fakt? Hast du den Satz schon einmal gehört? #jungenweinennicht #gefühle #jungs #elternsein #kita",
+ "v2": {
+  "hookstyle": "punch",
+  "hook": [
+   "Darf dein Sohn weinen?",
+   "Mythos oder Fakt?"
+  ],
+  "bar": [
+   "Jungen weinen nicht",
+   "Mythos oder Fakt · Folge 11"
+  ],
+  "promise": [
+   "Den Satz hören<br>viele Jungen früh.",
+   "Der Check:"
+  ],
+  "items": [
+   [
+    "Weinen ist für alle Kinder normal.",
+    "Fakt"
+   ],
+   [
+    "Trösten macht ein Kind nicht schwach.",
+    "Fakt"
+   ],
+   [
+    "Gefühle zeigen braucht oft Mut.",
+    "Fakt"
+   ]
+  ],
+  "why": "Jeder Junge darf traurig sein.",
+  "end": [
+   "Hast du den Satz schon gehört?",
+   "Folg uns für mehr Kita-Wissen."
+  ],
+  "say": [
+   "Viele denken immer noch, Jungen weinen nicht.",
+   "Mythos oder Fakt?",
+   "Hier kommt der Check:",
+   "Eins. Weinen ist für alle Kinder normal.",
+   "Zwei. Trösten macht ein Kind nicht schwach.",
+   "Drei. Gefühle zeigen braucht oft Mut.",
+   "Jeder Junge darf traurig sein.",
+   "Folg uns für mehr Kitawissen."
+  ],
+  "keys": [
+   null,
+   "Mythos",
+   null,
+   "normal",
+   "Trösten",
+   "Mut",
+   "traurig",
+   null
+  ],
+  "story": {
+   "frage": "Hast du „Jungen weinen nicht“ schon gehört?",
+   "ja": "Ja, leider",
+   "nein": "Nein, zum Glück"
+  },
+  "melodie": [
+   "einzeln",
+   "einzeln",
+   "einzeln",
+   "verbunden",
+   "verbunden",
+   "verbunden",
+   "einzeln",
+   "einzeln"
+  ]
+ },
+ "platforms": [
+  "instagram",
+  "facebook",
+  "youtube"
+ ]
+}

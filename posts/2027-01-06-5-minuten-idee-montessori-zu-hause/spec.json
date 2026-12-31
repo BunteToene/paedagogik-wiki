@@ -1,0 +1,144 @@
+{
+ "type": "reel",
+ "publish_at": "2027-01-06T11:00:00+00:00",
+ "uhrzeit": "12:00",
+ "slot": 1,
+ "linkedin_zeit": "08:30",
+ "accent": "#00A3C4",
+ "suchwort": "Montessori zu Hause",
+ "teil2": false,
+ "hook_varianten": [
+  "Will dein Kind alles selbst machen?",
+  "Montessori zu Hause für 0 Euro",
+  "3 Montessori-Ideen für fünf Minuten",
+  "So hilft dein Kind mit, ohne Holztablett",
+  "Alleine! Und jetzt?"
+ ],
+ "cover_text": "Will dein Kind alles SELBST machen?",
+ "kid": null,
+ "design": {
+  "series": "5-Minuten-Idee",
+  "scenes": [
+   [
+    "Will dein Kind alles selbst machen?",
+    "Montessori zu Hause"
+   ],
+   [
+    "Gießen",
+    "Wasser in ein Glas gießen."
+   ],
+   [
+    "Sortieren",
+    "Passende Socken zusammenlegen."
+   ],
+   [
+    "Wischen",
+    "Den Tisch selbst abwischen."
+   ],
+   [
+    "Was macht dein Kind schon allein?",
+    "Folg uns für mehr Kita-Wissen."
+   ]
+  ]
+ },
+ "caption": "Montessori zu Hause: 3 Ideen ganz ohne Material 👇\n\n„Hilf mir, es selbst zu tun“: Dieser Satz wird mit Maria Montessori verbunden, und dafür braucht ihr keine teuren Holztabletts. Lass dein Kind Wasser aus einem kleinen Krug ins Glas gießen, Socken zu Paaren legen oder nach dem Essen den Tisch abwischen. Geht etwas daneben, liegt ein Tuch bereit.\n\n💬 Was macht dein Kind schon allein? Schreib es in die Kommentare.\n📌 Speichern für einen Nachmittag drinnen.\n➡️ Schick es an Eltern, die ständig „Alleine!“ hören.\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#montessorizuhause #montessori #kleinkind #elternsein #kita",
+ "first_comment": "Ein kleiner Krug, nur halb voll, und ein Tuch daneben. So klappt das Gießen auch bei Zweijährigen oft schon gut. 💧👇",
+ "youtube": {
+  "title": "Montessori zu Hause: 3 Ideen ganz ohne Material #shorts #eltern #kita",
+  "description": "Montessori zu Hause klappt auch ganz ohne Material. Dein Kind will vieles selbst machen.\n\nDrei Ideen für fünf Minuten: Wasser in ein Glas gießen, die Socken zu Paaren legen und den Tisch selbst abwischen. Jeder kleine Schritt macht dein Kind stolz.\n\nWas macht dein Kind schon allein? Schreib es in die Kommentare.\n\nHinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nDie Stimme in den Videos basiert auf der echten Stimme unserer Kita-Leitung und wird mit KI erzeugt. Die Texte entstehen mit KI-Unterstützung, unser pädagogisches Team prüft und gibt sie frei.\n\n#montessorizuhause #montessori #kleinkind #pädagogik #erzieher #shorts",
+  "tags": [
+   "Montessori zu Hause",
+   "Montessori Kleinkind",
+   "Kind selbstständig",
+   "Kind will alles alleine machen",
+   "5-Minuten-Idee",
+   "Elternsein",
+   "Pädagogik-Wiki",
+   "Kita",
+   "Kleinkind",
+   "Erziehung",
+   "Elterntipps",
+   "Pädagogik",
+   "Erzieherin",
+   "Kindheitspädagogik",
+   "Shorts"
+  ],
+  "thumbnail": "cover.jpg",
+  "comment": "Ein kleiner Krug, nur halb voll, und ein Tuch daneben. So klappt das Gießen auch bei Zweijährigen oft schon gut. 💧👇"
+ },
+ "tiktok": "Montessori zu Hause, ganz ohne Material 💧 Drei Ideen für fünf Minuten. Was macht dein Kind schon allein? #montessorizuhause #montessori #kleinkind #elternsein #kita",
+ "v2": {
+  "hookstyle": "punch",
+  "hook": [
+   "Will dein Kind alles selbst machen?",
+   "Montessori zu Hause"
+  ],
+  "bar": [
+   "Montessori zu Hause",
+   "5-Minuten-Idee Nr. 10"
+  ],
+  "promise": [
+   "Ihr habt alles<br>schon im Haus.",
+   "Drei Ideen:"
+  ],
+  "items": [
+   [
+    "Wasser in ein Glas gießen.",
+    "Gießen"
+   ],
+   [
+    "Passende Socken zusammenlegen.",
+    "Sortieren"
+   ],
+   [
+    "Den Tisch selbst abwischen.",
+    "Wischen"
+   ]
+  ],
+  "why": "Jeder kleine Schritt macht dein Kind stolz.",
+  "end": [
+   "Was macht dein Kind schon allein?",
+   "Folg uns für mehr Kita-Wissen."
+  ],
+  "say": [
+   "Montessori zu Hause klappt auch ganz ohne Material.",
+   "Dein Kind will vieles selbst machen.",
+   "Drei Ideen für fünf Minuten:",
+   "Eins. Wasser in ein Glas gießen.",
+   "Zwei. Passende Socken zusammenlegen.",
+   "Drei. Den Tisch selbst abwischen.",
+   "Jeder kleine Schritt macht dein Kind stolz.",
+   "Folg uns für mehr Kitawissen."
+  ],
+  "keys": [
+   null,
+   "selbst",
+   null,
+   "Wasser",
+   "Socken",
+   "Tisch",
+   "stolz",
+   null
+  ],
+  "story": {
+   "frage": "Sagt dein Kind auch ständig „Alleine“?",
+   "ja": "Ja, den ganzen Tag",
+   "nein": "Nein, noch nicht"
+  },
+  "melodie": [
+   "einzeln",
+   "einzeln",
+   "einzeln",
+   "verbunden",
+   "verbunden",
+   "verbunden",
+   "einzeln",
+   "einzeln"
+  ]
+ },
+ "platforms": [
+  "instagram",
+  "facebook",
+  "youtube"
+ ]
+}

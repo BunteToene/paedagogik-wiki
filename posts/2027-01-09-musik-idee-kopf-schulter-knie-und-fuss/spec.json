@@ -1,0 +1,144 @@
+{
+ "type": "reel",
+ "publish_at": "2027-01-09T08:00:00+00:00",
+ "uhrzeit": "09:00",
+ "slot": 1,
+ "linkedin_zeit": "08:30",
+ "accent": "#72B52B",
+ "suchwort": "Kopf, Schulter, Knie und Fuß",
+ "teil2": false,
+ "hook_varianten": [
+  "Kennt dein Kind Kopf, Schulter, Knie und Fuß?",
+  "3 neue Ideen für ein altes Lied",
+  "So schnell schafft ihr das nie",
+  "Das Lied, bei dem alle durcheinanderkommen",
+  "Kopf, Schulter, Knie: ohne ein Wort"
+ ],
+ "cover_text": "Kennt dein Kind Kopf, SCHULTER, Knie?",
+ "kid": null,
+ "design": {
+  "series": "Musik-Idee",
+  "scenes": [
+   [
+    "Kennt dein Kind dieses Lied schon?",
+    "Kopf, Schulter, Knie und Fuß"
+   ],
+   [
+    "Langsam",
+    "Erst ganz langsam singen."
+   ],
+   [
+    "Schnell",
+    "Danach richtig schnell singen."
+   ],
+   [
+    "Stumm",
+    "Ein Wort einfach weglassen."
+   ],
+   [
+    "Wie schnell schafft ihr es?",
+    "Folg uns für mehr Kita-Wissen."
+   ]
+  ]
+ },
+ "caption": "Kopf, Schulter, Knie und Fuß: 3 Ideen, damit es spannend bleibt 👇\n\nDas Lied kennt fast jedes Kita-Kind. Singt es einmal ganz langsam, wie eine Schnecke, und danach so schnell, wie ihr könnt. In der dritten Runde lasst ihr ein Wort weg und zeigt nur auf die Stelle. Dabei wird viel gelacht, und dein Kind übt nebenbei Sprache und Bewegung.\n\n💬 Wie schnell schafft ihr es? Schreib eine Schnecke 🐌 oder eine Rakete 🚀.\n📌 Speichern für den nächsten Regentag.\n➡️ Schick es an Oma und Opa zum Mitsingen.\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#kopfschulterknieundfuß #kinderlieder #bewegungslied #elternsein #kita",
+ "first_comment": "Für Fortgeschrittene: Lasst bei jeder Runde ein Wort mehr weg, bis am Ende alle nur noch zeigen. 🤫👇",
+ "youtube": {
+  "title": "Kopf, Schulter, Knie und Fuß: 3 neue Spielideen #shorts #eltern #kita",
+  "description": "Kopf, Schulter, Knie und Fuß kennt fast jedes Kind. So wird das Lied wieder spannend.\n\nDrei Ideen zum Ausprobieren: erst ganz langsam singen, danach richtig schnell singen und ein Wort einfach weglassen. So übt dein Kind Bewegung und Sprache.\n\nWie schnell schafft ihr es? Schreib eine Schnecke 🐌 oder eine Rakete 🚀.\n\nHinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nDie Stimme in den Videos basiert auf der echten Stimme unserer Kita-Leitung und wird mit KI erzeugt. Die Texte entstehen mit KI-Unterstützung, unser pädagogisches Team prüft und gibt sie frei.\n\n#kopfschulterknieundfuß #kinderlieder #bewegungslied #pädagogik #erzieher #shorts",
+  "tags": [
+   "Kopf Schulter Knie und Fuß",
+   "Kinderlied mit Bewegung",
+   "Bewegungslieder Kita",
+   "Singen mit Kindern",
+   "Musik-Idee",
+   "Elternsein",
+   "Pädagogik-Wiki",
+   "Kita",
+   "Kleinkind",
+   "Erziehung",
+   "Elterntipps",
+   "Pädagogik",
+   "Erzieherin",
+   "Kindheitspädagogik",
+   "Shorts"
+  ],
+  "thumbnail": "cover.jpg",
+  "comment": "Für Fortgeschrittene: Lasst bei jeder Runde ein Wort mehr weg, bis am Ende alle nur noch zeigen. 🤫👇"
+ },
+ "tiktok": "Kopf, Schulter, Knie und Fuß 🐌🚀 Drei Ideen, damit das Lied wieder spannend wird. Wie schnell schafft ihr es? #kopfschulterknieundfuß #kinderlieder #bewegungslied #elternsein #kita",
+ "v2": {
+  "hookstyle": "punch",
+  "hook": [
+   "Kennt dein Kind dieses Lied schon?",
+   "Kopf, Schulter, Knie und Fuß"
+  ],
+  "bar": [
+   "Kopf, Schulter, Knie und Fuß",
+   "Musik-Idee Nr. 11"
+  ],
+  "promise": [
+   "Ein altes Lied,<br>drei neue Spiele.",
+   "Drei Ideen:"
+  ],
+  "items": [
+   [
+    "Erst ganz langsam singen.",
+    "Langsam"
+   ],
+   [
+    "Danach richtig schnell singen.",
+    "Schnell"
+   ],
+   [
+    "Ein Wort einfach weglassen.",
+    "Stumm"
+   ]
+  ],
+  "why": "So übt dein Kind Bewegung und Sprache.",
+  "end": [
+   "Wie schnell schafft ihr es?",
+   "Folg uns für mehr Kita-Wissen."
+  ],
+  "say": [
+   "Kopf, Schulter, Knie und Fuß kennt fast jedes Kind.",
+   "So wird das Lied wieder spannend.",
+   "Drei Ideen zum Ausprobieren:",
+   "Eins. Erst ganz langsam singen.",
+   "Zwei. Danach richtig schnell singen.",
+   "Drei. Ein Wort einfach weglassen.",
+   "So übt dein Kind Bewegung und Sprache.",
+   "Folg uns für mehr Kitawissen."
+  ],
+  "keys": [
+   null,
+   "Lied",
+   null,
+   "langsam",
+   "schnell",
+   "weglassen",
+   "Bewegung",
+   null
+  ],
+  "story": {
+   "frage": "Kann dein Kind das Lied auswendig?",
+   "ja": "Ja, komplett",
+   "nein": "Nein, noch nicht"
+  },
+  "melodie": [
+   "einzeln",
+   "einzeln",
+   "einzeln",
+   "verbunden",
+   "verbunden",
+   "verbunden",
+   "einzeln",
+   "einzeln"
+  ]
+ },
+ "platforms": [
+  "instagram",
+  "facebook",
+  "youtube"
+ ]
+}

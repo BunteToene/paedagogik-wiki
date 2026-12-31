@@ -1,0 +1,144 @@
+{
+ "type": "reel",
+ "publish_at": "2027-01-05T12:00:00+00:00",
+ "uhrzeit": "13:00",
+ "slot": 1,
+ "linkedin_zeit": "08:30",
+ "accent": "#F6A620",
+ "suchwort": "Kind isst nicht",
+ "teil2": true,
+ "hook_varianten": [
+  "Will dein Kind nur Nudeln essen?",
+  "Kind isst nicht: Teil 2",
+  "Schon wieder Nudeln ohne Soße?",
+  "So probiert dein Kind Neues ohne Streit am Tisch",
+  "3 Tipps für wählerische Kinder"
+ ],
+ "cover_text": "Will dein Kind nur NUDELN essen?",
+ "kid": null,
+ "design": {
+  "series": "Eltern fragen",
+  "scenes": [
+   [
+    "Will dein Kind nur Nudeln essen?",
+    "Kind isst nicht, Teil 2"
+   ],
+   [
+    "Mithelfen",
+    "Beim Kochen mithelfen lassen."
+   ],
+   [
+    "Anbieten",
+    "Neues immer wieder anbieten."
+   ],
+   [
+    "Vorbild",
+    "Selbst mit Freude davon essen."
+   ],
+   [
+    "Was isst dein Kind immer?",
+    "Folg uns für mehr Kita-Wissen."
+   ]
+  ]
+ },
+ "caption": "Kind isst nicht, nur Nudeln? Teil 2 für wählerische Esser 👇\n\nNudeln ohne Soße, jeden Tag. Viele Kleinkinder sind bei neuem Essen erst einmal vorsichtig. Bis zu 15 gute Erfahrungen kann es dauern, bis ein Kind etwas Neues mag, schreibt die AOK. Lass dein Kind beim Kochen helfen, stell Neues ohne Druck immer wieder dazu und iss selbst mit Freude davon. Nimmt dein Kind ab oder isst es kaum noch etwas, frag in der Kinderarztpraxis nach.\n\n💬 Was isst dein Kind immer? Ein Wort reicht.\n📌 Speichern für den nächsten Einkauf.\n➡️ Schick es an Eltern, die schon wieder Nudeln kochen.\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#kindisstnicht #kleinkind #familienessen #elternsein #kita",
+ "first_comment": "Ein Löffel Neues neben den Nudeln reicht. Wer nur schauen oder riechen will, darf das auch. 🍝👇",
+ "youtube": {
+  "title": "Kind isst nicht, nur Nudeln? Teil 2 mit 3 Tipps #shorts #eltern #kita",
+  "description": "Kind isst nicht, Teil 2: Dein Kind will nur Nudeln essen?\n\nDrei Dinge helfen dabei: beim Kochen mithelfen lassen, Neues immer wieder anbieten und selbst mit Freude davon essen. Viele Kinder brauchen dafür etwas Zeit.\n\nWas isst dein Kind immer? Ein Wort reicht.\n\nHinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nDie Stimme in den Videos basiert auf der echten Stimme unserer Kita-Leitung und wird mit KI erzeugt. Die Texte entstehen mit KI-Unterstützung, unser pädagogisches Team prüft und gibt sie frei.\n\n#kindisstnicht #kleinkind #familienessen #pädagogik #erzieher #shorts",
+  "tags": [
+   "Kind isst nicht",
+   "Kind isst nur Nudeln",
+   "Wählerische Esser",
+   "Kind probiert nichts Neues",
+   "Eltern fragen",
+   "Elternsein",
+   "Pädagogik-Wiki",
+   "Kita",
+   "Kleinkind",
+   "Erziehung",
+   "Elterntipps",
+   "Pädagogik",
+   "Erzieherin",
+   "Kindheitspädagogik",
+   "Shorts"
+  ],
+  "thumbnail": "cover.jpg",
+  "comment": "Ein Löffel Neues neben den Nudeln reicht. Wer nur schauen oder riechen will, darf das auch. 🍝👇"
+ },
+ "tiktok": "Kind isst nicht, Teil 2 🍝 Nur Nudeln, jeden Tag? Drei Dinge helfen. Was isst dein Kind immer? #kindisstnicht #kleinkind #familienessen #elternsein #kita",
+ "v2": {
+  "hookstyle": "punch",
+  "hook": [
+   "Will dein Kind nur Nudeln essen?",
+   "Kind isst nicht, Teil 2"
+  ],
+  "bar": [
+   "Kind isst nicht · Teil 2",
+   "Eltern fragen · Folge 10"
+  ],
+  "promise": [
+   "Neues braucht<br>oft viele Anläufe.",
+   "Drei Dinge helfen:"
+  ],
+  "items": [
+   [
+    "Beim Kochen mithelfen lassen.",
+    "Mithelfen"
+   ],
+   [
+    "Neues immer wieder anbieten.",
+    "Anbieten"
+   ],
+   [
+    "Selbst mit Freude davon essen.",
+    "Vorbild"
+   ]
+  ],
+  "why": "Viele Kinder brauchen dafür etwas Zeit.",
+  "end": [
+   "Was isst dein Kind immer?",
+   "Folg uns für mehr Kita-Wissen."
+  ],
+  "say": [
+   "Dein Kind isst nicht, nur Nudeln gehen immer.",
+   "Hier kommt Teil zwei.",
+   "Drei Dinge helfen dabei:",
+   "Eins. Beim Kochen mithelfen lassen.",
+   "Zwei. Neues immer wieder anbieten.",
+   "Drei. Selbst mit Freude davon essen.",
+   "Viele Kinder brauchen dafür etwas Zeit.",
+   "Folg uns für mehr Kitawissen."
+  ],
+  "keys": [
+   null,
+   "Teil",
+   null,
+   "Kochen",
+   "Neues",
+   "Freude",
+   "Zeit",
+   null
+  ],
+  "story": {
+   "frage": "Gab es bei euch heute Nudeln?",
+   "ja": "Ja, schon wieder",
+   "nein": "Nein, heute nicht"
+  },
+  "melodie": [
+   "einzeln",
+   "einzeln",
+   "einzeln",
+   "verbunden",
+   "verbunden",
+   "verbunden",
+   "einzeln",
+   "einzeln"
+  ]
+ },
+ "platforms": [
+  "instagram",
+  "facebook",
+  "youtube"
+ ]
+}

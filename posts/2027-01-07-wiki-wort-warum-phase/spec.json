@@ -1,0 +1,139 @@
+{
+ "type": "reel",
+ "publish_at": "2027-01-07T19:00:00+00:00",
+ "uhrzeit": "20:00",
+ "slot": 2,
+ "linkedin_zeit": "16:30",
+ "accent": "#F6A620",
+ "suchwort": "Warum-Phase",
+ "teil2": false,
+ "hook_varianten": [
+  "Fragt dein Kind den ganzen Tag: Warum?",
+  "Warum-Phase einfach erklärt",
+  "Beim zehnten Warum bist du müde?",
+  "3 Antworten auf jedes Warum",
+  "Du musst nicht alles wissen"
+ ],
+ "cover_text": "Fragt dein Kind ständig WARUM?",
+ "kid": null,
+ "design": {
+  "series": "Wiki-Wort",
+  "scenes": [
+   [
+    "Fragt dein Kind den ganzen Tag: Warum?",
+    "Wiki-Wort: Warum-Phase"
+   ],
+   [
+    "Zurückfragen",
+    "Erst nach seiner Idee fragen."
+   ],
+   [
+    "Nachsehen",
+    "Gemeinsam die Antwort suchen."
+   ],
+   [
+    "Ehrlich",
+    "Auch mal sagen: „Weiß ich nicht.“"
+   ],
+   [
+    "Was war die schwerste Frage?",
+    "Folg uns für mehr Kita-Wissen."
+   ]
+  ]
+ },
+ "caption": "Warum-Phase: Was hinter den vielen Fragen steckt 👇\n\nWarum ist der Mond noch da? Warum hat die Schnecke ein Haus? In der Warum-Phase wollen Kinder wissen, wie alles zusammenhängt. Du musst dafür kein Lexikon sein. Frag erst nach der Idee deines Kindes, sucht die Antwort gemeinsam und sag ruhig auch mal, dass du es nicht weißt.\n\n💬 Was war die schwerste Frage deines Kindes? Schreib sie auf.\n📌 Speichern für die nächste Fragerunde.\n➡️ Schick es an alle, die beim zehnten Warum müde werden.\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#warumphase #kleinkind #sprachentwicklung #elternsein #kita",
+ "first_comment": "Gute Gegenfrage: „Was glaubst du denn?“ Die Antworten sind oft so schön, dass sich ein kleines Notizheft lohnt. 📒👇",
+ "youtube": {
+  "title": "Warum-Phase: Fragt dein Kind den ganzen Tag? #shorts #eltern #kita",
+  "description": "In der Warum-Phase fragt dein Kind den ganzen Tag. Das ist ein gutes Zeichen.\n\nDrei Dinge helfen dabei: erst nach seiner Idee fragen, gemeinsam die Antwort suchen und auch mal sagen, dass du es nicht weißt. So bleibt dein Kind neugierig.\n\nWas war die schwerste Frage deines Kindes? Schreib sie auf.\n\nHinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nDie Stimme in den Videos basiert auf der echten Stimme unserer Kita-Leitung und wird mit KI erzeugt. Die Texte entstehen mit KI-Unterstützung, unser pädagogisches Team prüft und gibt sie frei.\n\n#warumphase #kleinkind #sprachentwicklung #pädagogik #erzieher #shorts",
+  "tags": [
+   "Warum-Phase",
+   "Kind fragt ständig warum",
+   "Warum Fragen Kinder",
+   "Fragealter",
+   "Wiki-Wort",
+   "Elternsein",
+   "Pädagogik-Wiki",
+   "Kita",
+   "Kleinkind",
+   "Erziehung",
+   "Elterntipps",
+   "Pädagogik",
+   "Erzieherin",
+   "Kindheitspädagogik",
+   "Shorts"
+  ],
+  "thumbnail": "cover.jpg",
+  "comment": "Gute Gegenfrage: „Was glaubst du denn?“ Die Antworten sind oft so schön, dass sich ein kleines Notizheft lohnt. 📒👇"
+ },
+ "tiktok": "Warum-Phase 📒 Dein Kind fragt den ganzen Tag? Drei Dinge helfen. Was war die schwerste Frage? #warumphase #kleinkind #sprachentwicklung #elternsein #kita",
+ "v2": {
+  "hookstyle": "punch",
+  "hook": [
+   "Fragt dein Kind den ganzen Tag: Warum?",
+   "Wiki-Wort: Warum-Phase"
+  ],
+  "bar": [
+   "Warum-Phase",
+   "Wiki-Wort Nr. 21"
+  ],
+  "promise": [
+   "Dein Kind denkt<br>gerade viel nach.",
+   "Drei Dinge helfen:"
+  ],
+  "items": [
+   [
+    "Erst nach seiner Idee fragen.",
+    "Zurückfragen"
+   ],
+   [
+    "Gemeinsam die Antwort suchen.",
+    "Nachsehen"
+   ],
+   [
+    "Auch mal sagen: „Weiß ich nicht.“",
+    "Ehrlich"
+   ]
+  ],
+  "why": "So bleibt dein Kind neugierig.",
+  "end": [
+   "Was war die schwerste Frage?",
+   "Folg uns für mehr Kita-Wissen."
+  ],
+  "say": [
+   "In der Warumphase fragt dein Kind den ganzen Tag.",
+   "Das ist ein gutes Zeichen.",
+   "Drei Dinge helfen dabei:",
+   "Eins. Erst nach seiner Idee fragen.",
+   "Zwei. Gemeinsam die Antwort suchen.",
+   "Drei. Ruhig zugeben, wenn du keine Antwort hast.",
+   "So bleibt dein Kind neugierig.",
+   "Folg uns für mehr Kitawissen."
+  ],
+  "keys": [
+   null,
+   "Zeichen",
+   null,
+   "Idee",
+   "Antwort",
+   "Antwort",
+   "neugierig",
+   null
+  ],
+  "melodie": [
+   "einzeln",
+   "einzeln",
+   "einzeln",
+   "verbunden",
+   "verbunden",
+   "verbunden",
+   "einzeln",
+   "einzeln"
+  ]
+ },
+ "platforms": [
+  "instagram",
+  "facebook",
+  "youtube"
+ ]
+}

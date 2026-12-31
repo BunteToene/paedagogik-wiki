@@ -1,0 +1,139 @@
+{
+ "type": "reel",
+ "publish_at": "2027-01-08T17:00:00+00:00",
+ "uhrzeit": "18:00",
+ "slot": 2,
+ "linkedin_zeit": "16:30",
+ "accent": "#00A3C4",
+ "suchwort": "Familienbett",
+ "teil2": false,
+ "hook_varianten": [
+  "Schläft dein Kind bei euch im Bett?",
+  "Familienbett: Ja oder nein?",
+  "Drei Uhr nachts, kalte Füße im Rücken",
+  "1, 2 oder 3: Wie schläft dein Kind?",
+  "Wer schläft bei euch wo?"
+ ],
+ "cover_text": "Schläft dein Kind bei EUCH im Bett?",
+ "kid": null,
+ "design": {
+  "series": "Freitagsfrage",
+  "scenes": [
+   [
+    "Schläft dein Kind bei euch im Bett?",
+    "Unsere Freitagsfrage"
+   ],
+   [
+    "Familienbett",
+    "Fast jede Nacht bei uns."
+   ],
+   [
+    "Ausnahme",
+    "Nur manchmal, wenn es krank ist."
+   ],
+   [
+    "Eigenes Bett",
+    "Immer im eigenen Bett."
+   ],
+   [
+    "Und bei euch?<br>Schreib 1, 2 oder 3.",
+    "Folg uns für mehr Kita-Wissen."
+   ]
+  ]
+ },
+ "caption": "Familienbett oder eigenes Bett: Wie schläft dein Kind? 👇\n\nUm drei Uhr nachts kommt jemand mit Kuscheltier und kalten Füßen. Manche Familien schlafen immer zusammen, andere nur, wenn ein Kind krank ist, und bei manchen hat jeder sein eigenes Bett. Bei Kleinkindern entscheidet ihr das selbst. Für Babys im ersten Jahr wird das eigene Bettchen im Elternschlafzimmer empfohlen.\n\n💬 Und bei euch? Schreib 1, 2 oder 3.\n📌 Speichern und am Wochenende noch einmal abstimmen lassen.\n➡️ Schick es an Freunde mit Kindern und vergleicht.\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#familienbett #freitagsfrage #kleinkind #elternsein #kita",
+ "first_comment": "1 = fast jede Nacht, 2 = nur manchmal, 3 = immer im eigenen Bett. Wer liegt bei euch quer? 🛏️👇",
+ "youtube": {
+  "title": "Familienbett oder eigenes Bett? Stimm ab #shorts #eltern #kita",
+  "description": "Familienbett oder eigenes Bett, wie schläft dein Kind? Das ist unsere Freitagsfrage.\n\nDrei Möglichkeiten zur Auswahl: 1. Fast jede Nacht bei uns. 2. Nur manchmal, wenn es krank ist. 3. Immer im eigenen Bett. Richtig ist, was zu eurer Familie passt. Für Babys im ersten Jahr wird das eigene Bettchen im Elternschlafzimmer empfohlen.\n\nUnd bei euch? Schreib 1, 2 oder 3.\n\nHinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nDie Stimme in den Videos basiert auf der echten Stimme unserer Kita-Leitung und wird mit KI erzeugt. Die Texte entstehen mit KI-Unterstützung, unser pädagogisches Team prüft und gibt sie frei.\n\n#familienbett #freitagsfrage #kleinkind #pädagogik #erzieher #shorts",
+  "tags": [
+   "Familienbett",
+   "Kind schläft im Elternbett",
+   "Familienbett ja oder nein",
+   "Kind eigenes Bett",
+   "Freitagsfrage",
+   "Elternsein",
+   "Pädagogik-Wiki",
+   "Kita",
+   "Kleinkind",
+   "Erziehung",
+   "Elterntipps",
+   "Pädagogik",
+   "Erzieherin",
+   "Kindheitspädagogik",
+   "Shorts"
+  ],
+  "thumbnail": "cover.jpg",
+  "comment": "1 = fast jede Nacht, 2 = nur manchmal, 3 = immer im eigenen Bett. Wer liegt bei euch quer? 🛏️👇"
+ },
+ "tiktok": "Familienbett oder eigenes Bett? 🛏️ Schreib 1, 2 oder 3. Für Babys im ersten Jahr wird das eigene Bettchen im Elternzimmer empfohlen. #familienbett #freitagsfrage #kleinkind #elternsein #kita",
+ "v2": {
+  "hookstyle": "punch",
+  "hook": [
+   "Schläft dein Kind bei euch im Bett?",
+   "Unsere Freitagsfrage"
+  ],
+  "bar": [
+   "Familienbett",
+   "Freitagsfrage Nr. 7"
+  ],
+  "promise": [
+   "Jede Familie<br>macht es anders.",
+   "Zur Auswahl:"
+  ],
+  "items": [
+   [
+    "Fast jede Nacht bei uns.",
+    "Familienbett"
+   ],
+   [
+    "Nur manchmal, wenn es krank ist.",
+    "Ausnahme"
+   ],
+   [
+    "Immer im eigenen Bett.",
+    "Eigenes Bett"
+   ]
+  ],
+  "why": "Richtig ist, was zu eurer Familie passt.",
+  "end": [
+   "Und bei euch?<br>Schreib 1, 2 oder 3.",
+   "Folg uns für mehr Kita-Wissen."
+  ],
+  "say": [
+   "Familienbett oder eigenes Bett, wie schläft dein Kind?",
+   "Das ist unsere Freitagsfrage.",
+   "Drei Möglichkeiten zur Auswahl:",
+   "Eins. Fast jede Nacht bei uns.",
+   "Zwei. Nur manchmal, wenn es krank ist.",
+   "Drei. Immer im eigenen Bett.",
+   "Richtig ist, was zu eurer Familie passt.",
+   "Folg uns für mehr Kitawissen."
+  ],
+  "keys": [
+   null,
+   "Freitagsfrage",
+   null,
+   "Nacht",
+   "manchmal",
+   "eigenen",
+   "passt",
+   null
+  ],
+  "melodie": [
+   "einzeln",
+   "einzeln",
+   "einzeln",
+   "verbunden",
+   "verbunden",
+   "verbunden",
+   "einzeln",
+   "einzeln"
+  ]
+ },
+ "platforms": [
+  "instagram",
+  "facebook",
+  "youtube"
+ ]
+}

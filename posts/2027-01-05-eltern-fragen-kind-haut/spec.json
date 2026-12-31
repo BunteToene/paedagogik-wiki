@@ -1,0 +1,139 @@
+{
+ "type": "reel",
+ "publish_at": "2027-01-05T19:00:00+00:00",
+ "uhrzeit": "20:00",
+ "slot": 2,
+ "linkedin_zeit": "16:30",
+ "accent": "#D81F4C",
+ "suchwort": "Kind haut",
+ "teil2": false,
+ "hook_varianten": [
+  "Haut dein Kind andere Kinder?",
+  "Dein Kind haut? Ihm fehlen oft die Worte",
+  "3 Dinge, wenn dein Kind haut",
+  "Schimpfen allein hilft beim Hauen selten",
+  "So lernt dein Kind Stopp zu sagen"
+ ],
+ "cover_text": "Haut dein Kind ANDERE Kinder?",
+ "kid": null,
+ "design": {
+  "series": "Eltern fragen",
+  "scenes": [
+   [
+    "Haut dein Kind andere Kinder?",
+    "Das steckt oft dahinter."
+   ],
+   [
+    "Stoppen",
+    "Sofort ruhig dazwischengehen."
+   ],
+   [
+    "Klar",
+    "Kurz sagen: „Hauen tut weh.“"
+   ],
+   [
+    "Üben",
+    "Später zusammen Worte üben."
+   ],
+   [
+    "Wobei haut dein Kind am ehesten?",
+    "Folg uns für mehr Kita-Wissen."
+   ]
+  ]
+ },
+ "caption": "Kind haut andere Kinder: Was du jetzt tun kannst 👇\n\nAuf dem Spielplatz, in der Kita, beim Geschwisterkind: Eben war noch alles gut, dann haut dein Kind. Bei Kleinkindern kommt das häufig vor, weil ihnen im Streit oft die Worte fehlen. Geh sofort ruhig dazwischen, sag kurz „Hauen tut weh“ und tröste zuerst das andere Kind. Später, wenn alle ruhig sind, übt ihr einen Satz wie „Stopp, das ist meins“.\n\n💬 Wobei haut dein Kind am ehesten? Ein Wort reicht.\n📌 Speichern für den nächsten Spielplatzbesuch.\n➡️ Schick es an Eltern, denen das gerade unangenehm ist.\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#kindhaut #kleinkind #gefühle #elternsein #kita",
+ "first_comment": "Ein Satz zum Üben: „Stopp, das ist meins.“ Mit zwei Kuscheltieren nachgespielt, macht das vielen Kindern sogar Spaß. 🧸👇",
+ "youtube": {
+  "title": "Kind haut andere Kinder? Das kannst du jetzt tun #shorts #eltern #kita",
+  "description": "Kind haut andere Kinder? Oft fehlen ihm die Worte. Das kommt bei Kleinkindern häufig vor.\n\nDrei Dinge helfen dabei: sofort ruhig dazwischengehen, kurz sagen, dass Hauen wehtut, und später zusammen Worte üben. Dein Kind muss das erst noch lernen.\n\nWobei haut dein Kind am ehesten? Ein Wort reicht.\n\nHinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nDie Stimme in den Videos basiert auf der echten Stimme unserer Kita-Leitung und wird mit KI erzeugt. Die Texte entstehen mit KI-Unterstützung, unser pädagogisches Team prüft und gibt sie frei.\n\n#kindhaut #kleinkind #gefühle #pädagogik #erzieher #shorts",
+  "tags": [
+   "Kind haut",
+   "Kind haut andere Kinder",
+   "Kleinkind schlägt",
+   "Kind haut in der Kita",
+   "Eltern fragen",
+   "Elternsein",
+   "Pädagogik-Wiki",
+   "Kita",
+   "Kleinkind",
+   "Erziehung",
+   "Elterntipps",
+   "Pädagogik",
+   "Erzieherin",
+   "Kindheitspädagogik",
+   "Shorts"
+  ],
+  "thumbnail": "cover.jpg",
+  "comment": "Ein Satz zum Üben: „Stopp, das ist meins.“ Mit zwei Kuscheltieren nachgespielt, macht das vielen Kindern sogar Spaß. 🧸👇"
+ },
+ "tiktok": "Kind haut andere Kinder? Oft fehlen ihm die Worte. Drei Dinge helfen 🧸 Wobei haut dein Kind am ehesten? #kindhaut #kleinkind #gefühle #elternsein #kita",
+ "v2": {
+  "hookstyle": "punch",
+  "hook": [
+   "Haut dein Kind andere Kinder?",
+   "Das steckt oft dahinter."
+  ],
+  "bar": [
+   "Kind haut andere Kinder",
+   "Eltern fragen · Folge 11"
+  ],
+  "promise": [
+   "Kleine Kinder können<br>es oft noch nicht sagen.",
+   "Drei Dinge helfen:"
+  ],
+  "items": [
+   [
+    "Sofort ruhig dazwischengehen.",
+    "Stoppen"
+   ],
+   [
+    "Kurz sagen: „Hauen tut weh.“",
+    "Klar"
+   ],
+   [
+    "Später zusammen Worte üben.",
+    "Üben"
+   ]
+  ],
+  "why": "Dein Kind muss das erst noch lernen.",
+  "end": [
+   "Wobei haut dein Kind am ehesten?",
+   "Folg uns für mehr Kita-Wissen."
+  ],
+  "say": [
+   "Wenn dein Kind haut, fehlen ihm oft die Worte.",
+   "Das kommt bei Kleinkindern häufig vor.",
+   "Drei Dinge helfen dabei:",
+   "Eins. Sofort ruhig dazwischengehen.",
+   "Zwei. Kurz sagen, dass Hauen wehtut.",
+   "Drei. Später zusammen Worte üben.",
+   "Dein Kind muss das erst noch lernen.",
+   "Folg uns für mehr Kitawissen."
+  ],
+  "keys": [
+   null,
+   "häufig",
+   null,
+   "ruhig",
+   "wehtut",
+   "Worte",
+   "lernen",
+   null
+  ],
+  "melodie": [
+   "einzeln",
+   "einzeln",
+   "einzeln",
+   "verbunden",
+   "verbunden",
+   "verbunden",
+   "einzeln",
+   "einzeln"
+  ]
+ },
+ "platforms": [
+  "instagram",
+  "facebook",
+  "youtube"
+ ]
+}

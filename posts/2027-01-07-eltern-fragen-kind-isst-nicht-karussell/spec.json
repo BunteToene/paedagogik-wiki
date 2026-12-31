@@ -1,0 +1,36 @@
+{
+ "type": "carousel",
+ "publish_at": "2027-01-07T08:00:00+00:00",
+ "accent": "#72B52B",
+ "cover_text": "Will dein Kind nichts ESSEN?",
+ "design": {
+  "series": "Zum Nachlesen",
+  "topic": "",
+  "title": "Will dein Kind nichts ESSEN?",
+  "badge": "",
+  "items": [
+   [
+    "Etwas Bekanntes dazustellen",
+    "Brot, Gurke oder Nudeln: Ein Teil auf dem Tisch ist immer vertraut. So findet dein Kind etwas."
+   ],
+   [
+    "Kleine Portionen auftun",
+    "Ein Löffel reicht für den Anfang. Nachnehmen ist leichter, als einen vollen Teller zu schaffen."
+   ],
+   [
+    "Ohne Probierzwang essen",
+    "Riechen, anschauen oder anfassen zählt auch. Du bietest an, dein Kind entscheidet."
+   ],
+   [
+    "Pausen vom Tisch erlauben",
+    "Zehn Minuten sitzen sind für kleine Kinder oft schon lang. Vereinbart, wann es aufstehen darf."
+   ],
+   [
+    "Auf die ganze Woche schauen",
+    "Ein Tag mit wenig Hunger ist oft normal. Nimmt dein Kind ab, frag in der Kinderarztpraxis nach."
+   ]
+  ],
+  "cta": "Was isst dein Kind zurzeit gar nicht?",
+  "share": "Und schick es deiner Kollegin."
+ }
+}

@@ -1,0 +1,139 @@
+{
+ "type": "reel",
+ "publish_at": "2027-01-06T17:00:00+00:00",
+ "uhrzeit": "18:00",
+ "slot": 2,
+ "linkedin_zeit": "16:30",
+ "accent": "#72B52B",
+ "suchwort": "Wartezimmer mit Kind",
+ "teil2": false,
+ "hook_varianten": [
+  "Langweilt sich dein Kind im Wartezimmer?",
+  "3 Spiele ohne Handy fürs Wartezimmer",
+  "Noch 30 Minuten warten, und jetzt?",
+  "So wartet dein Kind ohne Bildschirm",
+  "Alles, was ihr braucht, ist eure Tasche"
+ ],
+ "cover_text": "Langweilt sich dein Kind beim WARTEN?",
+ "kid": null,
+ "design": {
+  "series": "5-Minuten-Idee",
+  "scenes": [
+   [
+    "Langweilt sich dein Kind im Wartezimmer?",
+    "3 Spiele ohne Handy"
+   ],
+   [
+    "Schauen",
+    "Ich sehe was, was du nicht siehst."
+   ],
+   [
+    "Spüren",
+    "Mit dem Finger auf den Rücken malen."
+   ],
+   [
+    "Tasten",
+    "Dinge in der Tasche ertasten."
+   ],
+   [
+    "Was spielt ihr im Wartezimmer?",
+    "Folg uns für mehr Kita-Wissen."
+   ]
+  ]
+ },
+ "caption": "Wartezimmer mit Kind: 3 Spiele ohne Handy 👇\n\nDer Termin war um zehn, jetzt ist es halb elf, und dein Kind rutscht vom Stuhl. Diese Spiele gehen leise und im Sitzen: „Ich sehe was, was du nicht siehst“, mit dem Finger etwas auf den Rücken malen und raten lassen, oder mit geschlossenen Augen ertasten, was in deiner Tasche steckt.\n\n💬 Was spielt ihr im Wartezimmer? Schreib es in die Kommentare.\n📌 Speichern für den nächsten Arzttermin.\n➡️ Schick es an alle, die gerade öfter im Wartezimmer sitzen.\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#wartezimmer #spielideen #kleinkind #elternsein #kita",
+ "first_comment": "Beim Rückenmalen klappen für den Anfang Sonne, Kreis und Haus gut. Danach darf dein Kind auf deinen Rücken malen. ☀️👇",
+ "youtube": {
+  "title": "Wartezimmer mit Kind: 3 Spiele ohne Handy #shorts #eltern #kita",
+  "description": "Im Wartezimmer mit Kind zieht sich jede Minute. Diese Spiele gehen ohne Handy.\n\nDrei Ideen zum Ausprobieren: Ich sehe was, was du nicht siehst, mit dem Finger auf den Rücken malen und Dinge in der Tasche ertasten. Zusammen spielen verkürzt das Warten.\n\nWas spielt ihr im Wartezimmer? Schreib es in die Kommentare.\n\nHinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nDie Stimme in den Videos basiert auf der echten Stimme unserer Kita-Leitung und wird mit KI erzeugt. Die Texte entstehen mit KI-Unterstützung, unser pädagogisches Team prüft und gibt sie frei.\n\n#wartezimmer #spielideen #kleinkind #pädagogik #erzieher #shorts",
+  "tags": [
+   "Wartezimmer mit Kind",
+   "Spiele ohne Handy",
+   "Kind beschäftigen",
+   "Spiele für unterwegs",
+   "5-Minuten-Idee",
+   "Elternsein",
+   "Pädagogik-Wiki",
+   "Kita",
+   "Kleinkind",
+   "Erziehung",
+   "Elterntipps",
+   "Pädagogik",
+   "Erzieherin",
+   "Kindheitspädagogik",
+   "Shorts"
+  ],
+  "thumbnail": "cover.jpg",
+  "comment": "Beim Rückenmalen klappen für den Anfang Sonne, Kreis und Haus gut. Danach darf dein Kind auf deinen Rücken malen. ☀️👇"
+ },
+ "tiktok": "Wartezimmer mit Kind ☀️ Drei Spiele ohne Handy, leise und im Sitzen. Was spielt ihr beim Warten? #wartezimmer #spielideen #kleinkind #elternsein #kita",
+ "v2": {
+  "hookstyle": "punch",
+  "hook": [
+   "Langweilt sich dein Kind im Wartezimmer?",
+   "3 Spiele ohne Handy"
+  ],
+  "bar": [
+   "Im Wartezimmer mit Kind",
+   "5-Minuten-Idee Nr. 11"
+  ],
+  "promise": [
+   "Ihr braucht nur<br>eure Tasche.",
+   "Drei Ideen:"
+  ],
+  "items": [
+   [
+    "Ich sehe was, was du nicht siehst.",
+    "Schauen"
+   ],
+   [
+    "Mit dem Finger auf den Rücken malen.",
+    "Spüren"
+   ],
+   [
+    "Dinge in der Tasche ertasten.",
+    "Tasten"
+   ]
+  ],
+  "why": "Zusammen spielen verkürzt das Warten.",
+  "end": [
+   "Was spielt ihr im Wartezimmer?",
+   "Folg uns für mehr Kita-Wissen."
+  ],
+  "say": [
+   "Im Wartezimmer mit Kind zieht sich jede Minute.",
+   "Diese Spiele gehen ohne Handy.",
+   "Drei Ideen zum Ausprobieren:",
+   "Eins. Ich sehe was, was du nicht siehst.",
+   "Zwei. Mit dem Finger auf den Rücken malen.",
+   "Drei. Dinge in der Tasche ertasten.",
+   "Zusammen spielen verkürzt das Warten.",
+   "Folg uns für mehr Kitawissen."
+  ],
+  "keys": [
+   null,
+   "Handy",
+   null,
+   "sehe",
+   "Rücken",
+   "Tasche",
+   "Warten",
+   null
+  ],
+  "melodie": [
+   "einzeln",
+   "einzeln",
+   "einzeln",
+   "verbunden",
+   "verbunden",
+   "verbunden",
+   "einzeln",
+   "einzeln"
+  ]
+ },
+ "platforms": [
+  "instagram",
+  "facebook",
+  "youtube"
+ ]
+}
