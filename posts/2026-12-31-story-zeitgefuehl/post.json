@@ -12,5 +12,15 @@
   ],
   "story_variante": "C",
   "reel": "2026-12-31-wiki-wort-zeitgefuehl",
-  "approved": true
+  "approved": true,
+  "status": {
+    "instagram": {
+      "state": "posting",
+      "since": "2026-12-31T18:30:05.271656+00:00"
+    },
+    "facebook": {
+      "state": "posting",
+      "since": "2026-12-31T18:30:05.271671+00:00"
+    }
+  }
 }
