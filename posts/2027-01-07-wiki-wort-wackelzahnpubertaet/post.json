@@ -34,5 +34,15 @@
   },
   "approved": true,
   "video": "video.mp4",
-  "cover": "cover.jpg"
+  "cover": "cover.jpg",
+  "status": {
+    "youtube": {
+      "state": "scheduled",
+      "publish_at": "2027-01-07T12:00:00Z",
+      "vorab_at": "2027-01-01T19:28:05.013824+00:00",
+      "video_id": "7mxOqkabfKM",
+      "privacy": "private",
+      "thumbnail": "cover.jpg"
+    }
+  }
 }
