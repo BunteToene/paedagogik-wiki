@@ -32,7 +32,7 @@
     "thumbnail": "cover.jpg",
     "comment": "Für Fortgeschrittene: Lasst bei jeder Runde ein Wort mehr weg, bis am Ende alle nur noch zeigen. 🤫👇"
   },
-  "approved": false,
+  "approved": true,
   "video": "video.mp4",
   "cover": "cover.jpg"
 }

@@ -32,7 +32,7 @@
     "thumbnail": "cover.jpg",
     "comment": "1 = fast jede Nacht, 2 = nur manchmal, 3 = immer im eigenen Bett. Wer liegt bei euch quer? 🛏️👇"
   },
-  "approved": false,
+  "approved": true,
   "video": "video.mp4",
   "cover": "cover.jpg"
 }

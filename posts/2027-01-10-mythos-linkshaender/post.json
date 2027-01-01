@@ -32,7 +32,7 @@
     "thumbnail": "cover.jpg",
     "comment": "Schau beim Zähneputzen hin: Welche Hand greift zuerst nach der Zahnbürste, wenn sie genau in der Mitte liegt? ✋👇"
   },
-  "approved": false,
+  "approved": true,
   "video": "video.mp4",
   "cover": "cover.jpg"
 }

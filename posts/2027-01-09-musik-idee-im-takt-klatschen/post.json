@@ -32,7 +32,7 @@
     "thumbnail": "cover.jpg",
     "comment": "Pi-rat hat zwei Klatscher, Ba-na-ne drei. Damit könnt ihr schon beim Frühstück anfangen. 👏👇"
   },
-  "approved": false,
+  "approved": true,
   "video": "video.mp4",
   "cover": "cover.jpg"
 }
