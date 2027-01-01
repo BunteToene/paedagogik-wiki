@@ -12,5 +12,15 @@
   ],
   "story_variante": "A",
   "reel": "2027-01-01-alltags-tipp-gute-vorsaetze",
-  "approved": true
+  "approved": true,
+  "status": {
+    "instagram": {
+      "state": "posting",
+      "since": "2027-01-01T18:30:05.270136+00:00"
+    },
+    "facebook": {
+      "state": "posting",
+      "since": "2027-01-01T18:30:05.270155+00:00"
+    }
+  }
 }
