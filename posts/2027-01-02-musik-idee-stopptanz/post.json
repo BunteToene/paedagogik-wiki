@@ -37,12 +37,24 @@
   "cover": "cover.jpg",
   "status": {
     "youtube": {
-      "state": "scheduled",
-      "publish_at": "2027-01-02T08:00:00Z",
-      "vorab_at": "2026-12-22T13:58:01.990016+00:00",
-      "video_id": "lHNOOeNbK1c",
-      "privacy": "private",
-      "thumbnail": "cover.jpg"
+      "state": "posting",
+      "since": "2027-01-02T08:00:05.257126+00:00",
+      "vorab": {
+        "state": "scheduled",
+        "publish_at": "2027-01-02T08:00:00Z",
+        "vorab_at": "2026-12-22T13:58:01.990016+00:00",
+        "video_id": "lHNOOeNbK1c",
+        "privacy": "private",
+        "thumbnail": "cover.jpg"
+      }
+    },
+    "instagram": {
+      "state": "posting",
+      "since": "2027-01-02T08:00:05.257104+00:00"
+    },
+    "facebook": {
+      "state": "posting",
+      "since": "2027-01-02T08:00:05.257123+00:00"
     }
   }
 }
